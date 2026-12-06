@@ -1,0 +1,26 @@
+# Depois de revisar o pull request da proposta e fazer o merge, rode este fluxo
+# (aba Actions > Aprovar base legal > Run workflow) informando o nome de quem revisou.
+name: Aprovar base legal
+on:
+  workflow_dispatch:
+    inputs:
+      revisor:
+        description: "Nome de quem revisou a mudança"
+        required: true
+permissions:
+  contents: write
+jobs:
+  aprovar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python vigia/vigia.py aprovar --revisor "${{ inputs.revisor }}"
+      - run: |
+          git config user.name "vigia-reforma"
+          git config user.email "vigia@users.noreply.github.com"
+          git add -A base proposta || true
+          git commit -m "Base legal aprovada por ${{ inputs.revisor }}"
+          git push

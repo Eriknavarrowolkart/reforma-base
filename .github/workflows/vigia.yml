@@ -1,0 +1,48 @@
+# Copiar para .github/workflows/vigia.yml no repositório da base legal.
+# Roda todo dia às 6h (horário de Brasília). Se detectar mudança, abre uma issue e um
+# pull request com o texto novo. A base publicada só muda quando alguém da equipe aprova.
+name: Vigia da base legal
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # 06:17 em Brasília
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verificar fontes oficiais
+        run: python vigia/vigia.py verificar
+
+      - name: Publicar data da verificação e alertas no manifesto
+        run: |
+          git config user.name "vigia-reforma"
+          git config user.email "vigia@users.noreply.github.com"
+          git add base/manifest.json
+          git commit -m "vigia: verificação $(date -u +%F)" || true
+          git push
+
+      - name: Abrir revisão quando houver mudança
+        if: hashFiles('alertas.txt') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          RAMO="revisao-$(date -u +%Y%m%d)"
+          git checkout -b "$RAMO"
+          git add proposta/ || true
+          git commit -m "Proposta de atualização da base legal" || true
+          git push -u origin "$RAMO" || true
+          gh pr create --title "Revisar mudança na base legal ($(date -u +%F))" \
+            --body-file alertas.txt --base main --head "$RAMO" || true
+          gh issue create --title "Vigia: mudança detectada em $(date -u +%F)" --body-file alertas.txt || true
