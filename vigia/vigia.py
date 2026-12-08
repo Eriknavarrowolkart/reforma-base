@@ -40,10 +40,27 @@ def sha256(caminho: Path) -> str:
     return hashlib.sha256(caminho.read_bytes()).hexdigest()
 
 
-def baixar(url: str) -> str:
-    req = Request(url, headers={"User-Agent": "vigia-reforma-codigo-fonte/1.0"})
-    with urlopen(req, timeout=120) as r:
-        bruto = r.read()
+CABECALHOS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "pt-BR,pt;q=0.9",
+}
+
+
+def baixar(url: str, tentativas: int = 4) -> str:
+    import time
+    ultimo = None
+    for i in range(tentativas):
+        try:
+            with urlopen(Request(url, headers=CABECALHOS), timeout=120) as r:
+                bruto = r.read()
+            break
+        except Exception as e:  # o Planalto às vezes derruba a conexão; tenta de novo com espera
+            ultimo = e
+            time.sleep(15 * (i + 1))
+    else:
+        raise RuntimeError(f"{ultimo} (após {tentativas} tentativas)")
     for cod in ("utf-8", "windows-1252", "latin-1"):
         try:
             return bruto.decode(cod)

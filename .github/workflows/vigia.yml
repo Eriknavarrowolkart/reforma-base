@@ -38,11 +38,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          RAMO="revisao-$(date -u +%Y%m%d)"
-          git checkout -b "$RAMO"
-          git add proposta/ || true
-          git commit -m "Proposta de atualização da base legal" || true
-          git push -u origin "$RAMO" || true
-          gh pr create --title "Revisar mudança na base legal ($(date -u +%F))" \
-            --body-file alertas.txt --base main --head "$RAMO" || true
+          if [ -d proposta ]; then
+            RAMO="revisao-$(date -u +%Y%m%d)"
+            git checkout -b "$RAMO"
+            git add proposta/
+            git commit -m "Proposta de atualização da base legal"
+            git push -u origin "$RAMO"
+            gh pr create --title "Revisar mudança na base legal ($(date -u +%F))" \
+              --body-file alertas.txt --base main --head "$RAMO" || true
+          fi
           gh issue create --title "Vigia: mudança detectada em $(date -u +%F)" --body-file alertas.txt || true
