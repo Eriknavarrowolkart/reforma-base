@@ -71,7 +71,8 @@ def baixar(url: str, tentativas: int = 4) -> str:
 
 def html_para_texto(pagina: str) -> str:
     """Converte a página compilada do Planalto em texto, descartando o texto revogado (riscado)."""
-    p = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", pagina)
+    p = re.sub(r"\s+", " ", pagina)  # quebras de linha do código-fonte não são quebras de parágrafo
+    p = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", p)
     p = re.sub(r"(?is)<(strike|s|del)\b[^>]*>.*?</\1>", " ", p)  # redação revogada
     p = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</tr>", "\n", p)
     p = re.sub(r"(?s)<[^>]+>", " ", p)
@@ -80,7 +81,8 @@ def html_para_texto(pagina: str) -> str:
     return "\n".join(l for l in linhas if l)
 
 
-RE_ART = re.compile(r"^Art\.\s*(\d+)(?:º|°|o)?(?:\s*-\s*([A-Z]))?\.?\s", re.M)
+RE_ART = re.compile(r"^Art\s*\.\s*(\d+)\s*(?:º|°|o)?(?:\s*-\s*([A-Z]))?\s*\.?\s", re.M)
+RE_CABECALHO = re.compile(r"\n(?:LIVRO|TÍTULO|CAPÍTULO|Seção|Subseção|ANEXO)\b")
 
 
 def separar_artigos(texto: str) -> dict[str, str]:
@@ -94,7 +96,11 @@ def separar_artigos(texto: str) -> dict[str, str]:
     for i, m in enumerate(marcas):
         chave = m.group(1) + (f"-{m.group(2)}" if m.group(2) else "")
         fim = marcas[i + 1].start() if i + 1 < len(marcas) else len(texto)
-        corpo = texto[m.start():fim].strip()
+        corpo = texto[m.start():fim]
+        cab = RE_CABECALHO.search(corpo)  # título/capítulo/seção seguinte não faz parte do artigo
+        if cab:
+            corpo = corpo[:cab.start()]
+        corpo = re.sub(r"^Art\s*\.\s*", "Art. ", corpo.strip())
         if chave not in artigos:
             artigos[chave] = corpo
     return artigos
@@ -155,7 +161,8 @@ def verificar(html_local: str | None = None) -> int:
         calc["detectado_em"] = agora()
         novos_alertas.append(f"Calculadora da Receita mudou (commit {commit[:10]})")
 
-    manifesto["pendentes"] = sorted(pendentes.values(), key=lambda p: p["artigo"])
+    manifesto["pendentes"] = sorted(pendentes.values(),
+                                    key=lambda p: (int(re.match(r"\d+", p["artigo"]).group()), p["artigo"]))
     manifesto["ultima_verificacao"] = agora()
     gravar_json(BASE / "manifest.json", manifesto)
 
