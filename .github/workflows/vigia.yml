@@ -39,7 +39,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -d proposta ]; then
-            RAMO="revisao-$(date -u +%Y%m%d)"
+            RAMO="revisao-$(date -u +%Y%m%d-%H%M%S)"
             git checkout -b "$RAMO"
             git add proposta/
             git commit -m "Proposta de atualização da base legal"
