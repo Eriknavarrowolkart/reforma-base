@@ -1,9 +1,9 @@
 {
  "calculadora": {
   "commit_novo_detectado": "0d4b073da96db8d015e50736d1552bbc7623224e",
-  "detectado_em": "2026-12-08T19:46:31+00:00"
+  "detectado_em": "2026-12-08T19:52:58+00:00"
  },
- "lc214_ultima_coleta_ok": "2026-12-08T19:46:31+00:00",
+ "lc214_ultima_coleta_ok": "2026-12-08T19:52:57+00:00",
  "lc214_ultimo_erro": "2026-12-08T19:30:19+00:00 Remote end closed connection without response",
  "pendentes": [
   {
@@ -12,7 +12,512 @@
    "motivo": "artigo novo"
   },
   {
+   "artigo": "2",
+   "detectado_em": "2026-12-08T19:52:57+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "3",
+   "detectado_em": "2026-12-08T19:52:57+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "4",
+   "detectado_em": "2026-12-08T19:52:57+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "5",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "6",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "7",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "7-A",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "8",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "9",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
    "artigo": "10",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "11",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "12",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "13",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "14",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "15",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "16",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "17",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "18",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "19",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "20",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "21",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "22",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "23",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "24",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "25",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "26",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "27",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "28",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "29",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "30",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "31",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "32",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "33",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "34",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "35",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "36",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "37",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "38",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "39",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "40",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "41",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "42",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "43",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "44",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "45",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "46",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "47",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "48",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "49",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "50",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "51",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "52",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "53",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "54",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "55",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "56",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "57",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "58",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "59",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "60",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "61",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "62",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "63",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "64",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "65",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "66",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "67",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "68",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "69",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "70",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "71",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "72",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "73",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "74",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "75",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "76",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "77",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "78",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "79",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "80",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "81",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "81-A",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "82",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "83",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "84",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "85",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "86",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "87",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "88",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "89",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "90",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "91",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "92",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "93",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "94",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "95",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "96",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "97",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "98",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "98-A",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "98-B",
+   "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "99",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -67,11 +572,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "11",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "110",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -118,11 +618,6 @@
   },
   {
    "artigo": "119",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "12",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -177,11 +672,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "13",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "130",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -228,11 +718,6 @@
   },
   {
    "artigo": "139",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "14",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -287,11 +772,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "15",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "150",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -342,11 +822,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "16",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "160",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -354,6 +829,11 @@
   {
    "artigo": "161",
    "detectado_em": "2026-12-08T19:33:48+00:00",
+   "motivo": "artigo novo"
+  },
+  {
+   "artigo": "162",
+   "detectado_em": "2026-12-08T19:52:57+00:00",
    "motivo": "artigo novo"
   },
   {
@@ -388,11 +868,6 @@
   },
   {
    "artigo": "169",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "17",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -447,11 +922,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "18",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "180",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -498,11 +968,6 @@
   },
   {
    "artigo": "189",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "19",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -557,11 +1022,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "20",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "200",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -608,11 +1068,6 @@
   },
   {
    "artigo": "209",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "21",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -677,11 +1132,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "22",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "220",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -728,11 +1178,6 @@
   },
   {
    "artigo": "229",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "23",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -787,11 +1232,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "24",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "240",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -838,11 +1278,6 @@
   },
   {
    "artigo": "249",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "25",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -897,11 +1332,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "26",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "260",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -948,11 +1378,6 @@
   },
   {
    "artigo": "269",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "27",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -1007,11 +1432,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "28",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "280",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -1058,11 +1478,6 @@
   },
   {
    "artigo": "289",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "29",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -1117,11 +1532,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "30",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "300",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -1172,11 +1582,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "31",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "310",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -1223,11 +1628,6 @@
   },
   {
    "artigo": "319",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "32",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -1352,11 +1752,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "33",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "330",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -1403,11 +1798,6 @@
   },
   {
    "artigo": "339",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "34",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -1502,11 +1892,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "35",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "350",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -1553,11 +1938,6 @@
   },
   {
    "artigo": "359",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "36",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -1612,11 +1992,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "37",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "370",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -1663,11 +2038,6 @@
   },
   {
    "artigo": "379",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "38",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -1722,11 +2092,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "39",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "390",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -1773,11 +2138,6 @@
   },
   {
    "artigo": "399",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "40",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -1832,11 +2192,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "41",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "410",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -1867,6 +2222,11 @@
    "motivo": "artigo novo"
   },
   {
+   "artigo": "416",
+   "detectado_em": "2026-12-08T19:52:57+00:00",
+   "motivo": "artigo novo"
+  },
+  {
    "artigo": "417",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -1878,11 +2238,6 @@
   },
   {
    "artigo": "419",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "42",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -1937,11 +2292,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "43",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "430",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -1988,11 +2338,6 @@
   },
   {
    "artigo": "439",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "44",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -2047,11 +2392,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "45",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "450",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -2102,11 +2442,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "46",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "460",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -2153,11 +2488,6 @@
   },
   {
    "artigo": "469",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "47",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -2242,11 +2572,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "48",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "480",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -2298,11 +2623,6 @@
   },
   {
    "artigo": "489",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "49",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -2362,16 +2682,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "5",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "50",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "500",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -2418,11 +2728,6 @@
   },
   {
    "artigo": "509",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "51",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -2477,11 +2782,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "52",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "520",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -2528,11 +2828,6 @@
   },
   {
    "artigo": "529",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "53",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
   },
@@ -2587,11 +2882,6 @@
    "motivo": "artigo novo"
   },
   {
-   "artigo": "54",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
    "artigo": "540",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
@@ -2615,273 +2905,8 @@
    "artigo": "544",
    "detectado_em": "2026-12-08T19:33:48+00:00",
    "motivo": "artigo novo"
-  },
-  {
-   "artigo": "55",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "56",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "57",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "58",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "59",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "6",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "60",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "61",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "62",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "63",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "64",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "65",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "66",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "67",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "68",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "69",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "7",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "7-A",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "70",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "71",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "72",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "73",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "74",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "75",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "76",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "77",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "78",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "79",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "8",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "80",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "81",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "81-A",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "82",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "83",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "84",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "85",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "86",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "87",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "88",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "89",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "9",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "90",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "91",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "92",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "93",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "94",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "95",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "96",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "97",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "98",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "98-A",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "98-B",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
-  },
-  {
-   "artigo": "99",
-   "detectado_em": "2026-12-08T19:33:48+00:00",
-   "motivo": "artigo novo"
   }
  ],
- "ultima_verificacao": "2026-12-08T19:46:31+00:00",
+ "ultima_verificacao": "2026-12-08T19:52:58+00:00",
  "versao": 0
 }
