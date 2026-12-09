@@ -74,6 +74,9 @@ def html_para_texto(pagina: str) -> str:
     p = re.sub(r"\s+", " ", pagina)  # quebras de linha do código-fonte não são quebras de parágrafo
     p = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", p)
     p = re.sub(r"(?is)<(strike|s|del)\b[^>]*>.*?</\1>", " ", p)  # redação revogada
+    # redação revogada marcada por estilo (text-decoration: line-through), em qualquer tag
+    for _ in range(3):
+        p = re.sub(r"(?is)<(\w+)\b[^>]*line-through[^>]*>(?:(?!<\1\b).)*?</\1>", " ", p)
     p = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</tr>", "\n", p)
     p = re.sub(r"(?s)<[^>]+>", " ", p)
     p = html.unescape(p).replace("\xa0", " ")
@@ -97,6 +100,9 @@ def separar_artigos(texto: str) -> dict[str, str]:
         chave = m.group(1) + (f"-{m.group(2)}" if m.group(2) else "")
         fim = marcas[i + 1].start() if i + 1 < len(marcas) else len(texto)
         corpo = texto[m.start():fim]
+        fim_lei = re.search(r"\nBrasília, \d", corpo)  # assinaturas e nota de rodapé do último artigo
+        if fim_lei:
+            corpo = corpo[:fim_lei.start()]
         cab = RE_CABECALHO.search(corpo)  # título/capítulo/seção seguinte não faz parte do artigo
         if cab:
             corpo = corpo[:cab.start()]
