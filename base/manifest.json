@@ -5,11 +5,387 @@
  "calculadora": {
   "commit_revisado": "0d4b073da96db8d015e50736d1552bbc7623224e"
  },
- "lc214_ultima_coleta_ok": "2026-12-08T19:52:57+00:00",
+ "lc214_ultima_coleta_ok": "2026-12-10T00:11:23+00:00",
  "lc214_ultimo_erro": "2026-12-08T19:30:19+00:00 Remote end closed connection without response",
- "pendentes": [],
+ "pendentes": [
+  {
+   "artigo": "4",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "5",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "10",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "11",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "16",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "22",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "26",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "28",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "29",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "31",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "32",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "33",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "34",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "47",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "57",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "59",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "64",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "71",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "76",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "80",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "82",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "89",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "117",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "142",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "146",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "149",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "152",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "156",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "168",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "172",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "182",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "183",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "192",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "197",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "201",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "212",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "214",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "216",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "217",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "artigo revogado ou não localizado"
+  },
+  {
+   "artigo": "233",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "238",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "252",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "258",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "260",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "293",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "321",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "322",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "330",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "350",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "361",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "362",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "363",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "364",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "365",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "384",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "392",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "408",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "414",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "422",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "424",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "440",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "442",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "450",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "460",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "472",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "475",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "481",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "482",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "483",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "484",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "486",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "487",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "517",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "542",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "544",
+   "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  }
+ ],
  "revisado_em": "2026-12-08T19:57:29+00:00",
  "revisado_por": "Erik Navarro",
- "ultima_verificacao": "2026-12-08T19:52:58+00:00",
+ "ultima_verificacao": "2026-12-10T00:11:24+00:00",
  "versao": 1
 }
