@@ -5,7 +5,7 @@
  "calculadora": {
   "commit_revisado": "0d4b073da96db8d015e50736d1552bbc7623224e"
  },
- "lc214_ultima_coleta_ok": "2026-12-11T02:43:58+00:00",
+ "lc214_ultima_coleta_ok": "2026-12-12T02:35:02+00:00",
  "lc214_ultimo_erro": "2026-12-08T19:30:19+00:00 Remote end closed connection without response",
  "pendentes": [
   {
@@ -386,6 +386,6 @@
  ],
  "revisado_em": "2026-12-08T19:57:29+00:00",
  "revisado_por": "Erik Navarro",
- "ultima_verificacao": "2026-12-11T02:43:59+00:00",
+ "ultima_verificacao": "2026-12-12T02:35:02+00:00",
  "versao": 1
 }
