@@ -3,9 +3,11 @@
   "lc214.json": "e7f9b21a883c6656b37ac072da6b8663e8792fe8770946a387e7f93cdeb7b147"
  },
  "calculadora": {
-  "commit_revisado": "0d4b073da96db8d015e50736d1552bbc7623224e"
+  "commit_novo_detectado": "ff5ac61d7cc3a6f74165a77c855739b4d454ae28",
+  "commit_revisado": "0d4b073da96db8d015e50736d1552bbc7623224e",
+  "detectado_em": "2026-12-31T17:18:50+00:00"
  },
- "lc214_ultima_coleta_ok": "2026-12-30T19:36:21+00:00",
+ "lc214_ultima_coleta_ok": "2026-12-31T17:18:49+00:00",
  "lc214_ultimo_erro": "2026-12-08T19:30:19+00:00 Remote end closed connection without response",
  "pendentes": [
   {
@@ -386,6 +388,6 @@
  ],
  "revisado_em": "2026-12-08T19:57:29+00:00",
  "revisado_por": "Erik Navarro",
- "ultima_verificacao": "2026-12-30T19:36:22+00:00",
+ "ultima_verificacao": "2026-12-31T17:18:50+00:00",
  "versao": 1
 }
