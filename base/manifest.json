@@ -3,11 +3,11 @@
   "lc214.json": "e7f9b21a883c6656b37ac072da6b8663e8792fe8770946a387e7f93cdeb7b147"
  },
  "calculadora": {
-  "commit_novo_detectado": "ff5ac61d7cc3a6f74165a77c855739b4d454ae28",
+  "commit_novo_detectado": "06f9de383c7f3f560ab582dc3f98c80d5d87ae15",
   "commit_revisado": "0d4b073da96db8d015e50736d1552bbc7623224e",
-  "detectado_em": "2027-01-01T17:33:58+00:00"
+  "detectado_em": "2027-01-02T16:24:20+00:00"
  },
- "lc214_ultima_coleta_ok": "2027-01-01T17:33:58+00:00",
+ "lc214_ultima_coleta_ok": "2027-01-02T16:24:20+00:00",
  "lc214_ultimo_erro": "2026-12-08T19:30:19+00:00 Remote end closed connection without response",
  "pendentes": [
   {
@@ -26,8 +26,18 @@
    "motivo": "texto alterado"
   },
   {
+   "artigo": "10-A",
+   "detectado_em": "2027-01-02T16:24:20+00:00",
+   "motivo": "artigo novo"
+  },
+  {
    "artigo": "11",
    "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "12",
+   "detectado_em": "2027-01-02T16:24:20+00:00",
    "motivo": "texto alterado"
   },
   {
@@ -156,6 +166,16 @@
    "motivo": "texto alterado"
   },
   {
+   "artigo": "170",
+   "detectado_em": "2027-01-02T16:24:20+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "170-A",
+   "detectado_em": "2027-01-02T16:24:20+00:00",
+   "motivo": "artigo novo"
+  },
+  {
    "artigo": "172",
    "detectado_em": "2026-12-10T00:11:23+00:00",
    "motivo": "texto alterado"
@@ -228,6 +248,21 @@
   {
    "artigo": "260",
    "detectado_em": "2026-12-10T00:11:23+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "283",
+   "detectado_em": "2027-01-02T16:24:20+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "284",
+   "detectado_em": "2027-01-02T16:24:20+00:00",
+   "motivo": "texto alterado"
+  },
+  {
+   "artigo": "287",
+   "detectado_em": "2027-01-02T16:24:20+00:00",
    "motivo": "texto alterado"
   },
   {
@@ -388,6 +423,6 @@
  ],
  "revisado_em": "2026-12-08T19:57:29+00:00",
  "revisado_por": "Erik Navarro",
- "ultima_verificacao": "2027-01-01T17:33:58+00:00",
+ "ultima_verificacao": "2027-01-02T16:24:20+00:00",
  "versao": 1
 }
